@@ -1,0 +1,37 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="22dp">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Telegram Research Sender" android:textSize="24sp"
+            android:textStyle="bold" android:textColor="#17212B" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Send only text you deliberately enter below. This app does not monitor other apps or capture keyboard input system-wide."
+            android:textSize="14sp" android:textColor="#52606D" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="22dp" android:text="Telegram bot token" />
+        <EditText android:id="@+id/tokenInput" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:hint="Paste token from BotFather"
+            android:inputType="textPassword" android:singleLine="true" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="14dp" android:text="Chat ID" />
+        <EditText android:id="@+id/chatIdInput" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:hint="Your Telegram chat ID"
+            android:inputType="text" android:singleLine="true" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="14dp" android:text="Research text" />
+        <EditText android:id="@+id/messageInput" android:layout_width="match_parent"
+            android:layout_height="150dp" android:gravity="top|start"
+            android:hint="Type a test message here..." android:inputType="textMultiLine"
+            android:minLines="5" />
+        <Button android:id="@+id/sendButton" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:layout_marginTop="18dp"
+            android:text="Send test text to Telegram" />
+        <TextView android:id="@+id/statusText" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:layout_marginTop="14dp"
+            android:text="Ready. Nothing is sent until you tap Send."
+            android:textColor="#52606D" android:textSize="14sp" />
+    </LinearLayout>
+</ScrollView>
